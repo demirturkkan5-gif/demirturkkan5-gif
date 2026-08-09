@@ -1,5 +1,5 @@
 ### Hi there 👋
-I'm Demir, a Precision Agriculture & Agricultural Robotics enthusiast.
+I'm Demir,a Precision Agriculture & Agricultural Robotics enthusiast.
 
 🌾 Agricultural Engineering @ Nigde Omer Halisdemir University
 🤖 Learning: Python, Arduino, AI/ML
